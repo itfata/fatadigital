@@ -141,7 +141,7 @@ footer{padding-top:65px;padding-bottom:25px}
 .included h2{max-width:480px}
 .included ul{list-style:none;margin:0;padding:0}
 .included li{padding:15px 0;border-bottom:1px solid #c4cbbf;font-size:14px}
-.included li:before{content:'↗';margin-right:20px}
+.included li:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.5;margin-right:18px;vertical-align:middle}
 @media(min-width:1600px){body{font-size:18px}
 .header,.hero,.section,.contact,footer{padding-left:72px;padding-right:72px}
 }
@@ -1036,3 +1036,10 @@ h2{font-weight:600;letter-spacing:-.045em}
 .case-grid{grid-template-columns:repeat(3,1fr)}
 .case-study .section-heading>p{color:var(--dim)}
 @media(max-width:1000px){.case-grid{grid-template-columns:1fr}}
+
+.hero-top{justify-content:flex-end}
+/* buttons without arrow: same size and type as before, text centred */
+.button{justify-content:center!important;text-align:center}
+.button>span:only-child{font-size:inherit!important;line-height:inherit}
+.header-cta,.hero .button-dark{min-width:188px}
+@media(max-width:560px){.hero .button-dark{min-width:198px}}

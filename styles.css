@@ -1037,9 +1037,14 @@ h2{font-weight:600;letter-spacing:-.045em}
 .case-study .section-heading>p{color:var(--dim)}
 @media(max-width:1000px){.case-grid{grid-template-columns:1fr}}
 
-.hero-top{justify-content:flex-end}
-/* buttons without arrow: same size and type as before, text centred */
-.button{justify-content:center!important;text-align:center}
-.button>span:only-child{font-size:inherit!important;line-height:inherit}
-.header-cta,.hero .button-dark{min-width:188px}
-@media(max-width:560px){.hero .button-dark{min-width:198px}}
+.hero-top .eyebrow,.scroll-link{visibility:hidden}
+.text-link>span:only-child{font-size:inherit!important;line-height:inherit}
+.contact-direct a{min-height:69px}
+/* arrows hidden: buttons keep their exact size, text centred */
+.button>span[aria-hidden]{visibility:hidden}
+.button>span:first-child{position:relative;left:23.5px}
+@media(max-width:1150px){.button>span:first-child{left:18.6px}}
+@media(max-width:560px){.hero-actions .button>span:first-child{left:20.7px}}
+button[type=submit].button{justify-content:center!important}
+button[type=submit].button>span[aria-hidden]{display:none}
+button[type=submit].button>span:first-child{left:0}

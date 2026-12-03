@@ -1048,3 +1048,6 @@ h2{font-weight:600;letter-spacing:-.045em}
 button[type=submit].button{justify-content:center!important}
 button[type=submit].button>span[aria-hidden]{display:none}
 button[type=submit].button>span:first-child{left:0}
+
+/* 2026-12-03: concept stores */
+.project-sela .project-image{background:linear-gradient(145deg,#c9a990,#3a2a22)!important} .project-eravelle .project-image{background:linear-gradient(145deg,#8b8a84,#1a1b1a)!important}

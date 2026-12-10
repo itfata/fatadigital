@@ -255,7 +255,7 @@ r.addEventListener('mouseenter',function(){clearInterval(tm)});r.addEventListene
 (function(){var f=document.getElementById('lead-form');if(!f)return;var st=document.getElementById('lead-status');
 function tr(k){var d=(window.FATA_TRANSLATIONS||{})[document.documentElement.lang]||(window.FATA_TRANSLATIONS||{}).en||{};return d[k]||''}
 var next=f.querySelector('input[name=_next]');if(next)next.value=location.origin+location.pathname+'?sent=1#contact';
-if(/[?&]sent=1/.test(location.search)){st.textContent=tr('formok');try{window.gtag&&gtag('event','generate_lead',{method:'form'})}catch(x){}try{history.replaceState(null,'',location.pathname+'#contact')}catch(x){}}
+if(/[?&]sent=1/.test(location.search)){st.textContent=tr('formok');try{window.gtag&&gtag('event','generate_lead',{method:'form'})}catch(x){}setTimeout(function(){try{history.replaceState(null,'',location.pathname+'#contact')}catch(x){}},5000)}
 f.addEventListener('submit',function(e){st.classList.remove('is-error');var n=f.elements.name.value.trim(),c=f.elements.contact.value.trim();
 if(!n||!c){e.preventDefault();st.textContent=tr('formreq');st.classList.add('is-error');return}
 var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;var l=b.querySelector('span');if(l)l.textContent=tr('formsending')}st.textContent=tr('formsending')});

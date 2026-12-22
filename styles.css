@@ -1053,4 +1053,4 @@ button[type=submit].button>span:first-child{left:0}
 .project-sela .project-image{background:linear-gradient(145deg,#c9a990,#3a2a22)!important} .project-eravelle .project-image{background:linear-gradient(145deg,#8b8a84,#1a1b1a)!important}
 .project-sela{display:none!important}
 @media(min-width:561px){.project-linea{grid-column:auto!important;justify-self:stretch!important;width:auto!important}}
-.project-haneul{max-width:100%;width:100%}.project-haneul .project-image{background:linear-gradient(145deg,#81d8d0,#2a9d94)!important}
+.project-haneul{max-width:100%;width:100%}.project-haneul .project-image{background:linear-gradient(145deg,#81d8d0,#2a9d94)!important}.project-tarso .project-image{background:linear-gradient(145deg,#8a9a5b,#2f3a17)!important}
